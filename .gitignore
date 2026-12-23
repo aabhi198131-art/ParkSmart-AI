@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Runtime data & secrets
+backend/data/
+*.db
+*.db-wal
+*.db-shm
+.jwt_secret
+.env
+.env.*
+!.env.example
+
+# Trained model artefacts (regenerate with `python -m scripts.train_model`)
+backend/app/ai/models/*.joblib
+backend/app/ai/models/model_metadata.json
+
+# Node
+node_modules/
+frontend/dist/
+*.tsbuildinfo
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+backend/app/ai/data/
